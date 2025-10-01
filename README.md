@@ -224,7 +224,7 @@ To get the stats for specific NFT, we need to add the [Nakamigos NFT contract a
 ## Top buyers of NFTs on Opensea
 
 To know who are top buyers of NFTs, we can use the[following query](https://ide.bitquery.io/Top-buyers-of-NFTs-on-Opensea).
-
+->this part may be duplicated
 ```
 {
   EVM(dataset: combined, network: eth) {
